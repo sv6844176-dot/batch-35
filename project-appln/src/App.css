@@ -1,0 +1,27 @@
+body.light {
+  background-color: white;
+  color: black;
+}
+
+body.dark {
+  background-color: black;
+  color: white;
+}
+
+body {
+  transition: 0.3s;
+}
+
+.container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.btns button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
