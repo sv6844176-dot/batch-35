@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.stars {
+  margin-top: 20px;
+}
+
+span {
+  font-size: 50px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.active {
+  color: gold;
+}
+
+.inactive {
+  color: gray;
+}
